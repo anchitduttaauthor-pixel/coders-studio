@@ -4,10 +4,10 @@ AI-powered Arduino & embedded systems firmware generator with a hardware-first s
 
 ## ⬇️ Download Latest Release
 
-[![Download for Windows](https://img.shields.io/badge/Download_for-Windows_(.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/anchitduttaauthor-pixel/coders-studio/releases/latest)
-[![Download for Android](https://img.shields.io/badge/Download_for-Android_(.apk)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/anchitduttaauthor-pixel/coders-studio/releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download_for-Windows_(.exe)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/anchitduttaauthor-pixel/coders-studio/releases/latest/download/Coders-Studio-Windows.exe)
+[![Download for Android](https://img.shields.io/badge/Download_for-Android_(.apk)-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/anchitduttaauthor-pixel/coders-studio/releases/latest/download/Coders-Studio-Android.apk)
 
-> **Direct Releases Link:** [github.com/anchitduttaauthor-pixel/coders-studio/releases/latest](https://github.com/anchitduttaauthor-pixel/coders-studio/releases/latest)
+> **All Releases & Changelogs:** [github.com/anchitduttaauthor-pixel/coders-studio/releases/latest](https://github.com/anchitduttaauthor-pixel/coders-studio/releases/latest)
 
 ---
 
