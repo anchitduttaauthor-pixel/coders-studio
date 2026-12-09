@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Web & Electron build outputs
+dist/
+dist-ssr/
+release/
+out/
+
+# Capacitor & Android build outputs
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.apk
+*.aab
+*.exe
+
+# Environment & secrets (never commit local keys)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db

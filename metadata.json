@@ -1,0 +1,6 @@
+{
+  "name": "Microcontroller Code Generator",
+  "description": "Generate hardware-accurate Arduino C++ sketches, safety diagnostics, and plain-text pinout wiring for any microcontroller using only the components you have.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
